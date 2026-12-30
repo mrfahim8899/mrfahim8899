@@ -1,27 +1,27 @@
-Hi, I'm Fahim
+# Hi, I'm Fahim
 
-Welcome to my GitHub profile!
+**Founder of Mobile Support Centre | Android & Web Developer**
 
-I'm building Mobile Support Centre, a digital platform for mobile services, accessories, and customer support.
+I build practical digital solutions focused on mobile services, accessories, and customer support.
 
-About Me
+## About Me
 
-- Working on Android and web application development.
-- Building practical digital solutions.
-- Learning and improving through real-world projects.
+- Building Android and web applications.
+- Working with Firebase and modern web technologies.
+- Improving products through practical, real-world projects.
 
-Featured Project
+## Featured Project
 
-Mobile Support Centre
+### [Mobile Support Centre](https://github.com/mrfahim8899/Mobile-support-center-)
 
-A mobile service platform with an Android app, online store, and admin panel.
+A digital mobile-service platform with an Android app, online store, and administration panel.
 
-- "Project Repository" (https://github.com/mrfahim8899/Mobile-support-center-)
-- "Live Website" (https://mrfahim8899.github.io/Mobile-support-center-/)
-- "Online Store" (https://mrfahim8899.github.io/Mobile-support-center-/admin-panel/store.html)
-- "Admin Panel" (https://mrfahim8899.github.io/Mobile-support-center-/admin-panel/)
+- [Source Code](https://github.com/mrfahim8899/Mobile-support-center-)
+- [Live Website](https://mrfahim8899.github.io/Mobile-support-center-/)
+- [Online Store](https://mrfahim8899.github.io/Mobile-support-center-/admin-panel/store.html)
+- [Admin Panel](https://mrfahim8899.github.io/Mobile-support-center-/admin-panel/)
 
-Technologies
+## Technologies
 
 - HTML, CSS, JavaScript
 - Firebase Authentication
@@ -29,10 +29,10 @@ Technologies
 - Android
 - GitHub Actions
 
-Contact
+## Contact
 
-- Business: mobilesupportcentre00@gmail.com
+- Business email: [mobilesupportcenter00@gmail.com](mailto:mobilesupportcenter00@gmail.com)
 
 ---
 
-Building, learning, and improving one project at a time.
+*Building, learning, and improving one project at a time.*
